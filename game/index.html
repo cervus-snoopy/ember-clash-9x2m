@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Ember Clash — Lantern Bridge Duel</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d0918;
+    min-height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #f2ead8;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    background: #150e2e;
+    box-shadow: 0 0 60px rgba(255, 122, 47, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+  #error {
+    margin-top: 12px;
+    color: #ff8a7a;
+    font-size: 14px;
+    min-height: 1.2em;
+  }
+  .hint {
+    margin-top: 4px;
+    color: rgba(242, 234, 216, 0.55);
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+  }
+  .hint b { color: rgba(255, 210, 122, 0.9); font-weight: 600; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="error" role="alert"></div>
+<p class="hint">
+  <b>P1 EMBER</b> — A/D move · W jump · F jab · G heavy · H kick · J fireball &nbsp;&nbsp;·&nbsp;&nbsp;
+  <b>P2 HERON</b> — ←/→ move · ↑ jump · K jab · L heavy · ; kick · ' dash-slash<br>
+  Hold away to block · 50 meter = special · P pause · R restart · M mute · ENTER start
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
